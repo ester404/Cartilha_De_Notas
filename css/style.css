@@ -95,6 +95,9 @@
 
   .content-wrap{max-width:880px;margin:0 auto;padding:56px 48px 100px;}
 
+  .hero-brand{display:flex;flex-direction:column;align-items:center;margin-bottom:40px;}
+  .hero-brand img{width:108px;height:108px;border-radius:50%;object-fit:cover;border:4px solid var(--cream-card);box-shadow:0 14px 30px rgba(10,43,39,.18);margin-bottom:14px;}
+  .hero-brand .hero-brand-name{font-family:'Playfair Display',serif;font-weight:700;font-size:20px;letter-spacing:1.5px;color:var(--wine);}
   .doc-header{margin-bottom:8px;}
   .doc-header .eyebrow{color:var(--tan);font-weight:700;font-size:11.5px;letter-spacing:3px;margin-bottom:12px;}
   .doc-header h1{font-size:clamp(30px,4vw,44px);color:var(--wine);line-height:1.1;margin-bottom:16px;}
