@@ -45,7 +45,8 @@
 <a class="sb-item" href="#item27"><span class="n">27</span>Reembolso de Tanque</a>
 <a class="sb-item" href="#item28"><span class="n">28</span>Pagamento da Franquia</a>
 <a class="sb-item" href="#item29"><span class="n">29</span>Carbigdata Tecnologia</a>
-<a class="sb-item" href="#item30"><span class="n">30</span>Reembolso de Peças</a></div>
+<a class="sb-item" href="#item30"><span class="n">30</span>Reembolso de Peças</a>
+<a class="sb-item" href="#item31"><span class="n">31</span>Pagamento pelo Bot</a></div>
 </aside>
 
 <div id="main">
@@ -1597,6 +1598,50 @@
 <div class="resumo">
 <div class="label">Resumo</div>
 <p>Reembolso de peças exige documentação completa, autorização assinada pelo GOV ou reconhecida em firma, e pagamento subido na Split como Acordo Segurado ou Terceiro. Após o pagamento, anexar formulário e NFs e lançar na planilha de Vidros e Pequenos Reembolsos 2026.</p>
+</div>
+</div>
+
+<div class="item" id="item31">
+  <div class="item-num">31</div>
+  <h3 class="item-title">Pagamento pelo Bot</h3>
+  <div class="item-rule"></div>
+<h4 class="subhead">1 — Abrir o CMD como administrador</h4>
+<ul class="steps">
+<li><span class="step-circle"><span>1</span></span><span class="step-text"> Pesquisar "cmd" na barra de pesquisa do Windows</span></li>
+<li><span class="step-circle"><span>2</span></span><span class="step-text"> Clicar com o botão direito em Prompt de Comando e escolher <strong>Executar como administrador</strong></span></li>
+</ul>
+<div class="ref-shot">
+<img src="assets/bot-passo-1-cmd-como-administrador.jpg" alt="Pesquisar "cmd" e escolher Executar como administrador">
+<div class="ref-shot-caption">Pesquisar "cmd" e escolher Executar como administrador</div>
+</div>
+<h4 class="subhead">2 — Entrar na pasta do bot</h4>
+<ul class="steps">
+<li><span class="step-circle"><span>1</span></span><span class="step-text"> Copiar e colar no CMD (botão direito do mouse):</span></li>
+</ul>
+<div class="wine-box">
+<div class="text">cd C:\pipefy_bot</div>
+</div>
+<div class="ref-shot">
+<img src="assets/bot-passo-2-cd-pipefy-bot.jpg" alt="CMD aberto como administrador, na pasta C:\pipefy_bot">
+<div class="ref-shot-caption">CMD aberto como administrador, na pasta C:\pipefy_bot</div>
+</div>
+<h4 class="subhead">3 — Rodar o comando do pagamento</h4>
+<ul class="steps">
+<li><span class="step-circle"><span>1</span></span><span class="step-text"> Depois disso, colocar o próximo comando no CMD</span></li>
+<li><span class="step-circle"><span>2</span></span><span class="step-text"> Alterar sempre o nome da autorização que você deseja efetuar o pagamento</span></li>
+</ul>
+<div class="wine-box">
+<div class="label">Comando</div>
+<div class="text">py -3.12 preencher_pipefy.py "0026-2026 - Autorização financeira - OFICINA VITOR ALEX - JOEL DOS SANTOS FEITOSA.docx"</div>
+</div>
+<div class="ref-shot">
+<img src="assets/bot-passo-3-comando-preencher-pipefy.jpg" alt="Comando do bot — copiar com o botão direito e trocar o nome da autorização">
+<div class="ref-shot-caption">Comando do bot — copiar com o botão direito e trocar o nome da autorização</div>
+</div>
+<div class="tip"><span class="dot">●</span> O nome entre aspas é o do arquivo da autorização que será paga — troque sempre por ele antes de executar. Os nomes do exemplo são fictícios.</div>
+<div class="resumo">
+<div class="label">Resumo</div>
+<p>Para pagar pelo bot: abrir o CMD como administrador, entrar na pasta com <em>cd C:\pipefy_bot</em> e rodar o comando <em>py -3.12 preencher_pipefy.py</em> com o nome da autorização financeira entre aspas, sempre trocando pelo arquivo do pagamento que será feito.</p>
 </div>
 </div>
 
